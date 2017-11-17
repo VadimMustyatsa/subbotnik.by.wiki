@@ -4,5 +4,5 @@
 
 1. [Модель продукта](https://docs.google.com/drawings/d/1UXLNuclzv3fw0w45BZmwnMH10eUKXrWxUs8VIWKUY4M/) (Product Model)
 1. [Дорожная карта разработки продукта](https://trello.com/b/sDui7hnP) (Roadmap) 
-1. [Карта влияния на цель первого этапа разработки](https://app.mindmup.com/map/_free/2017/10/bdd6d070b09f11e7847bcf8d6270b59d) (Impact Map)
+1. [Карта влияния на цель первого этапа разработки](https://app.mindmup.com/map/_free/2017/10/72686a20bb9b11e7baa449a215f9207c) (Impact Map)
 1. [Карта рассказов пользователей продукта](https://subbotnik.storiesonboard.com/m/actionorg) (User Story Map)
